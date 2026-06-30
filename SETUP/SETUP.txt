@@ -1,0 +1,6 @@
+1-Make sure Node JS version 24.15 (LTS) is installed on your system.
+2-Open the project folder in visual studio code.
+3-Open a new terminal window by clicking on "Terminal" in the menu bar then click on New Terminal.
+4-Type the command "bun install" without the double quotes to install all the required packages.
+5-Type the command "bun run dev" to start the development server.
+6-Open your browser of choice and go to http://localhost:3000.

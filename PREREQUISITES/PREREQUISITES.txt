@@ -1,0 +1,3 @@
+1- Node.js version 24.15 (LTS) can be downloaded from https://nodejs.org/en/download
+2- Visual Studio Code can be downloaded from https://code.visualstudio.com/sha/download?build=stable&os=win32-x64-user
+3- Bun , be sure to install Bun through windows terminal (powershell)  using this command powershell -c "irm bun.sh/install.ps1|iex"
